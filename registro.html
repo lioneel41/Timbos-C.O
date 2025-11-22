@@ -1,0 +1,159 @@
+  <html lang="es">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Timbos C.O</title>
+  <link rel="icon" href="img/Logo de TIMBOS C.O..png">
+  <style>
+    body {
+      background-color: #fff;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .registro-container {
+      background-color: #fff;
+      border: 2px solid #e10600;
+      border-radius: 12px;
+      padding: 2.5rem;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    h1 {
+      color: #e10600;
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      color: #222;
+      font-weight: 600;
+      margin-top: 1rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1.5px solid #ccc;
+      border-radius: 8px;
+      margin-top: 0.3rem;
+      transition: border-color 0.3s ease;
+    }
+
+    input:focus {
+      border-color: #e10600;
+      outline: none;
+    }
+
+    .checkbox {
+      text-align: left;
+      margin-top: 1rem;
+    }
+
+    .checkbox a {
+      color: #e10600;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .checkbox a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      background-color: #e10600;
+      color: white;
+      border: none;
+      padding: 0.7rem 2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #c40500;
+    }
+
+    p {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    a.volver {
+      color: #e10600;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a.volver:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="registro-container">
+    <h1>Crear Cuenta</h1>
+
+    <form id="registroForm">
+      <label for="User">Nombre Completo:</label>
+      <input id="User" name="User" type="text" placeholder="Ingrese su nombre" required>
+
+      <label for="email">Correo Electrónico:</label>
+      <input id="email" name="email" type="email" placeholder="aguerolionel@gmail.com" required>
+
+      <label for="contraseña">Contraseña:</label>
+      <input id="contraseña" name="contraseña" type="password" placeholder="***" required>
+
+      <div class="checkbox">
+        <label>
+          <input type="checkbox" name="terminos" required>
+          Acepto los <a href="#">términos y condiciones</a>
+        </label>
+      </div>
+
+      <button type="submit">Registrarse</button>
+    </form>
+
+    <p>¿Ya tenés cuenta? <a href="iniciosesion.html" class="volver">Iniciá sesión</a></p>
+  </div>
+
+  <script>
+    document.getElementById("registroForm").addEventListener("submit", e => {
+      e.preventDefault();
+
+      const usuario = {
+        user: document.getElementById("User").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        contraseña: document.getElementById("contraseña").value.trim()
+      };
+
+      const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+
+      const existe = usuarios.some(u => u.email === usuario.email);
+      if (existe) {
+        alert("Ese correo ya está registrado.");
+        return;
+      }
+
+      usuarios.push(usuario);
+      localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+      alert("Cuenta creada con éxito. ¡Ahora podés iniciar sesión!");
+     window.location.href = "iniciosesion.html";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<!-- LOGO Y TITULO-->
+    <title>Timbos C.O</title>
+    <link rel="icon" href="img/Logo de TIMBOS C.O..png">
+
+</head>
+<body>
+    
+    <header>
+        <h1>Timbos C.O</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+     
+            <div class="carrito-container">
+            <span class="carrito-icono"></span>
+            <span class="contador-carrito">0</span>
+          
+            <div class="menu-carrito">
+                <h3>Tu Carrito</h3>
+                <ul class="lista-carrito"></ul>
+                <p>Total: <span class="total-carrito">$0</span></p>
+                <button class="btn-pagar"> Pagar ahora </button>
+              </div>
+
+            </div>
+
+            
+        <div id="usuario-info"></div>
+        <button id="btnLogin" class="btn-login" onclick="window.location.href='iniciosesion.html'">IniciarSesion</button>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Bienvenidos a Timbos C.O</h2>
+            <p>La mejor tienda de botines en Argentina</p>
+        </section>
+
+        <section class="productos">
+            <article class="Producto">
+                <img src="img/adidas predator.jpg" alt="Adidas Predator para futbol 11">
+                <h2>Adidas Predator para futbol 11 </h2>
+                <p>$65000</p>
+                <a href="#" class="btn - btn-primary btn-agregar" data-id="1" data-nombre="Adidas Predator para futbol 11"
+                data-precio="$65000" data-image="img/adidas predator.jpg">Agregar al carrito</a>
+            </article>
+
+          <article class="Producto">
+                <img src="img/nike predator.webp" alt="Nike predator para futbol 11">
+                <h2>Nike predator para futbol 11 </h2>
+                <p>$70000</p>
+                <a href="#" class="btn - btn-primary btn-agregar" data-id="2" data-nombre="Nike predator para futbol 11"
+                data-precio="$70000" data-image="img/nike predator.webp">Agregar al carrito</a>
+                </article> 
+
+           <article class="Producto">
+
+      
+                <img src="img/puma.jpg" alt="Puma color rojo para futbol 11">
+                <h2>Puma color rojo para futbol 11 </h2>
+                <p>$50000</p>
+                <a href="#" class="btn - btn-primary btn-agregar" data-id="3" data-nombre="Puma color rojo para futbol 11"
+                data-precio="50000" data-image="img/puma.jpg">Agregar al carrito</a>
+                  </article>
+
+
+            <article class="Producto">
+
+                <img src="img/skeachers.jpg" alt="skeachers para futbol 11">
+                <h2>skeachers  para futbol 11 </h2>
+                <p>$40000</p>
+                <a href="#" class="btn - btn-primary btn-agregar" data-id="4" data-nombre="Skeachers para futbol 11"
+                data-precio="$40000" data-image="img/skeachers.jpg">Agregar al carrito</a>
+                  </article>
+
+            <article class="Producto">
+                <img src="img/umbro.jpg" alt="Umbro para fubtol 11">
+                <h2>Umbro para fubtol 11 </h2>
+                <p>$25000</p>
+                <a href="#" class="btn - btn-primary btn-agregar" data-id="5" data-nombre="Umbro para futbol 11"
+                data-precio="$40000" data-image="img/skeachers.jpg">Agregar al carrito</a>
+            </article>
+        </section>
+    </main>
+
+<footer>
+      <section id="Contacto">
+          <p>&copy; 2025 TimbosC.O</p>
+
+          <div class="social-icons">
+            <a href="https://www.facebook.com/timbosc.o" target="_blank" rel="noopener">
+                    <img src="img/facebook.jpg" alt="Facebook" />
+                </a>
+                <a href="https://www.instagram.com/timbosc.o" target="_blank" rel="noopener">
+                    <img src="img/instagram.jpg" alt="Instagram" />
+                </a>
+                <a href="https://www.twitter.com/timbosc.o" target="_blank" rel="noopener">
+                    <img src="img/twitter.jpg" alt="Twitter" />
+                </a>
+            
+  
+          </div>
+      </section>
+
+
+
+</footer>
+<script src="js/carrito.js"></script>
+</body>
+</html>
